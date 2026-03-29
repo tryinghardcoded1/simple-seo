@@ -1,0 +1,7 @@
+{
+  "name": "Simple SEO",
+  "description": "A comprehensive SEO suite for website audits, keyword research, and competitive analysis powered by Gemini 3. Includes AI consultation with success rate predictions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
